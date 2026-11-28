@@ -1,0 +1,9 @@
+# Local .terraform directory
+.terraform/*
+
+# .tfstate state files
+*.tfstate
+*.tfstate.*
+
+#ft variables file, may incude sensitive data
+*.tfvars
